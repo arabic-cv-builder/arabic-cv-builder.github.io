@@ -142,7 +142,7 @@
     var list = personalList(s);
     if (!list.length) return '';
     return list.map(function (it) {
-      return '<div class="pro-line"><strong>' + esc(it.label) + ':</strong> ' + esc(it.value) + '</div>';
+      return '<div class="pro-line"><strong>' + esc(it.label) + ':</strong> <bdi>' + esc(it.value) + '</bdi></div>';
     }).join('');
   }
 
@@ -150,7 +150,7 @@
     var list = personalList(s);
     if (!list.length) return '';
     return '<div class="cv-personal">' + list.map(function (it) {
-      return '<span><strong>' + esc(it.label) + ':</strong> ' + esc(it.value) + '</span>';
+      return '<span><strong>' + esc(it.label) + ':</strong> <bdi>' + esc(it.value) + '</bdi></span>';
     }).join('<span class="dot">•</span>') + '</div>';
   }
 
@@ -176,9 +176,9 @@
     return '<header class="pro-head">' +
       (trim(s.photo) ? '<div class="pro-photo">' + photoHtml(s) + '</div>' : '') +
       '<div class="pro-id">' +
-      '<h1 class="cv-name">' + esc(name) + '</h1>' +
+      '<h1 class="cv-name"><bdi>' + esc(name) + '</bdi></h1>' +
       '<div class="pro-rule"></div>' +
-      (role ? '<p class="cv-role">' + esc(role) + '</p>' : '') +
+      (role ? '<p class="cv-role"><bdi>' + esc(role) + '</bdi></p>' : '') +
       ((contact || personalLinesHtml(s)) ? '<div class="pro-contact">' + contact + personalLinesHtml(s) + '</div>' : '') +
       '</div></header>';
   }
