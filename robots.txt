@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# بعد ما تنشر الموقع، حط الدومين بدل السطر اللي تحت
+Sitemap: https://example.com/sitemap.xml
