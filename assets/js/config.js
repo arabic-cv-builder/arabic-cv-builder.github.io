@@ -9,6 +9,9 @@ window.SITE_CONFIG = {
   // وصف قصير بيظهر في عنوان التاب لما الصفحة ملهاش عنوان
   tagline: 'سيرة ذاتية بالعربي مجاناً',
 
+  // الشكل الافتراضي للسيرة: 'pro' (مصري) أو 'ats' (دولي) أو 'classic' أو 'modern' أو 'minimal'
+  defaultStyle: 'pro',
+
   // لينك فايفر اللي بيظهر في صندوق «عايز سيرة مصممة؟»
   fiverrUrl: 'https://www.fiverr.com/seif_mohamed_eg',
 

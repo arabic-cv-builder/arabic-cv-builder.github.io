@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مولد سيرة ذاتية بالعربي مجاناً — نزّل PDF في دقيقة</title>
-<meta name="description" content="اعمل سيرة ذاتية بالعربي مجاناً: اكتب بياناتك، شوف السيرة بتتبني قدامك، ونزّلها PDF بمقاس A4. من غير تسجيل، وبياناتك بتفضل على جهازك.">
+<meta name="description" content="اعمل سيرة ذاتية بالعربي أو الإنجليزي مجاناً: اكتب بياناتك، شوف السيرة بتتبني قدامك، ونزّلها PDF بمقاس A4. من غير تسجيل، وبياناتك بتفضل على جهازك.">
 <link rel="canonical" href="./">
 <meta property="og:type" content="website">
 <meta property="og:title" content="مولد سيرة ذاتية بالعربي مجاناً">
@@ -23,17 +23,21 @@
 }
 </script>
 </head>
-<body data-title="مولد سيرة ذاتية بالعربي مجاناً">
+<body data-title="مولد سيرة ذاتية بالعربي مجاناً" data-title-en="Free Arabic CV builder">
 
 <header class="site-header no-print">
   <div class="wrap bar">
-    <a class="brand" href="index.html"><span class="mark" data-site-initial>س</span><span data-site-name>سيرتي</span></a>
-    <nav class="site-nav" aria-label="القائمة">
-      <a href="index.html" aria-current="page">الأداة</a>
-      <a href="templates.html">النماذج</a>
-      <a href="#articles">المقالات</a>
-      <a href="about.html">عن الموقع</a>
+    <a class="brand" href="index.html"><span class="mark" data-site-initial>Y</span><span data-site-name>Your CV</span></a>
+    <nav class="site-nav" data-i18n-aria="nav.menu">
+      <a href="index.html" aria-current="page" data-i18n="nav.tool">الأداة</a>
+      <a href="templates.html" data-i18n="nav.templates">النماذج</a>
+      <a href="#articles" data-i18n="nav.articles">المقالات</a>
+      <a href="about.html" data-i18n="nav.about">عن الموقع</a>
     </nav>
+    <div class="lang-switch" role="group" aria-label="تبديل اللغة" data-i18n-aria="lang.switch">
+      <button type="button" class="lang-btn" data-lang-btn="ar" aria-pressed="true">AR</button>
+      <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+    </div>
   </div>
 </header>
 
@@ -41,95 +45,154 @@
   <div class="wrap">
 
     <section class="hero no-print">
-      <h1>اعمل سيرة ذاتية بالعربي ونزّلها PDF مجاناً</h1>
-      <p class="lead">اكتب بياناتك، وشوف السيرة بتتبني قدامك لحظة بلحظة، وفي الآخر اطبعها PDF نظيفة بمقاس A4. من غير تسجيل، ومن غير ما بياناتك تطلع من جهازك.</p>
+      <h1 data-i18n="hero.h1">اعمل سيرة ذاتية بالعربي ونزّلها PDF مجاناً</h1>
+      <p class="lead" data-i18n="hero.lead">اكتب بياناتك، وشوف السيرة بتتبني قدامك لحظة بلحظة، وفي الآخر اطبعها PDF نظيفة بمقاس A4. من غير تسجيل، ومن غير ما بياناتك تطلع من جهازك.</p>
     </section>
 
     <div class="builder">
       <!-- ================= الفورم ================= -->
       <form class="panel form-panel no-print" id="cv-form" novalidate>
         <fieldset>
-          <legend>البيانات الأساسية</legend>
+          <legend data-i18n="form.basic">البيانات الأساسية</legend>
           <div class="field">
-            <label for="f-name">الاسم الكامل</label>
-            <input id="f-name" type="text" data-bind="name" placeholder="محمد سعيد عبد الحميد" autocomplete="name">
+            <label for="f-name" data-i18n="form.name">الاسم الكامل</label>
+            <input id="f-name" type="text" data-bind="name" data-i18n-ph="form.name.ph" placeholder="محمد سعيد عبد الحميد" autocomplete="name">
           </div>
           <div class="field">
-            <label for="f-role">المسمى الوظيفي اللي بتدوّر عليه</label>
-            <input id="f-role" type="text" data-bind="role" placeholder="محاسب عام">
-            <div class="hint">مثال: محاسب عام، مهندس مدني، مدرس لغة إنجليزية.</div>
+            <label for="f-role" data-i18n="form.role">المسمى الوظيفي اللي بتدوّر عليه</label>
+            <input id="f-role" type="text" data-bind="role" data-i18n-ph="form.role.ph" placeholder="محاسب عام">
+            <div class="hint" data-i18n="form.role.hint">مثال: محاسب عام، مهندس مدني، مدرس لغة إنجليزية.</div>
           </div>
           <div class="grid-2">
             <div class="field">
-              <label for="f-email">الإيميل</label>
+              <label for="f-email" data-i18n="form.email">الإيميل</label>
               <input id="f-email" type="email" data-bind="email" placeholder="name@example.com" autocomplete="email" dir="ltr">
             </div>
             <div class="field">
-              <label for="f-phone">الموبايل</label>
+              <label for="f-phone" data-i18n="form.phone">الموبايل</label>
               <input id="f-phone" type="tel" data-bind="phone" placeholder="0100 123 4567" autocomplete="tel" dir="ltr">
             </div>
           </div>
           <div class="grid-2">
             <div class="field">
-              <label for="f-city">المدينة</label>
-              <input id="f-city" type="text" data-bind="city" placeholder="القاهرة، مصر">
+              <label for="f-city" data-i18n="form.city">المدينة</label>
+              <input id="f-city" type="text" data-bind="city" data-i18n-ph="form.city.ph" placeholder="القاهرة، مصر">
             </div>
             <div class="field">
-              <label for="f-linkedin">لينكدإن (اختياري)</label>
-              <input id="f-linkedin" type="text" data-bind="linkedin" placeholder="linkedin.com/in/username" dir="ltr">
+              <label for="f-linkedin" data-i18n="form.linkedin">لينكدإن (اختياري)</label>
+              <input id="f-linkedin" type="text" data-bind="linkedin" data-i18n-ph="form.linkedin.ph" placeholder="linkedin.com/in/username" dir="ltr">
             </div>
           </div>
         </fieldset>
 
         <fieldset>
-          <legend>نبذة عنك</legend>
+          <legend data-i18n="form.summary">نبذة عنك</legend>
           <div class="field">
-            <label for="f-summary">3 أو 4 سطر يشرحوا خبرتك وبتدوّر على إيه</label>
-            <textarea id="f-summary" data-bind="summary" rows="4" placeholder="محاسب بخبرة 4 سنين في شركات التجارة والتوزيع، متخصص في إعداد القوائم المالية ومطابقات البنوك. بدوّر على فرصة في شركة كبيرة فيها نظام محاسبة واضح."></textarea>
-            <div class="hint">ده أول حاجة المسؤول بيقراها، فخليها محددة وبدون كلام عام.</div>
+            <label for="f-summary" data-i18n="form.summary.label">3 أو 4 سطر يشرحوا خبرتك وبتدوّر على إيه</label>
+            <textarea id="f-summary" data-bind="summary" rows="4" data-i18n-ph="form.summary.ph" placeholder="محاسب بخبرة 4 سنين في شركات التجارة والتوزيع، متخصص في إعداد القوائم المالية ومطابقات البنوك. بدوّر على فرصة في شركة كبيرة فيها نظام محاسبة واضح."></textarea>
+            <div class="hint" data-i18n="form.summary.hint">ده أول حاجة المسؤول بيقراها، فخليها محددة وبدون كلام عام.</div>
           </div>
         </fieldset>
 
         <fieldset>
-          <legend>الخبرة العملية</legend>
+          <legend data-i18n="form.exp">الخبرة العملية</legend>
           <div id="exp-list"></div>
-          <button type="button" class="add-btn" data-action="add-exp">+ أضف خبرة</button>
+          <button type="button" class="add-btn" data-action="add-exp" data-i18n="form.addExp">+ أضف خبرة</button>
         </fieldset>
 
         <fieldset>
-          <legend>التعليم</legend>
+          <legend data-i18n="form.edu">التعليم</legend>
           <div id="edu-list"></div>
-          <button type="button" class="add-btn" data-action="add-edu">+ أضف مؤهل</button>
+          <button type="button" class="add-btn" data-action="add-edu" data-i18n="form.addEdu">+ أضف مؤهل</button>
         </fieldset>
 
         <fieldset>
-          <legend>المهارات واللغات</legend>
+          <legend data-i18n="form.skills">المهارات واللغات</legend>
           <div class="field">
-            <label for="f-skills">المهارات (افصل بينهم بفاصلة)</label>
-            <textarea id="f-skills" data-bind="skills" rows="2" placeholder="إكسل المتقدم، إعداد القوائم المالية، التحليل المالي، QuickBooks"></textarea>
+            <label for="f-skills" data-i18n="form.skills.label">المهارات (افصل بينهم بفاصلة)</label>
+            <textarea id="f-skills" data-bind="skills" rows="2" data-i18n-ph="form.skills.ph" placeholder="إكسل المتقدم، إعداد القوائم المالية، التحليل المالي، QuickBooks"></textarea>
           </div>
           <div class="field">
-            <label for="f-languages">اللغات</label>
-            <textarea id="f-languages" data-bind="languages" rows="2" placeholder="العربي (اللغة الأم)، الإنجليزي (جيد جداً)"></textarea>
+            <label for="f-languages" data-i18n="form.languages">اللغات</label>
+            <textarea id="f-languages" data-bind="languages" rows="2" data-i18n-ph="form.languages.ph" placeholder="العربي (اللغة الأم)، الإنجليزي (جيد جداً)"></textarea>
           </div>
           <div class="field">
-            <label for="f-courses">دورات وشهادات (سطر لكل واحدة، اختياري)</label>
-            <textarea id="f-courses" data-bind="courses" rows="2" placeholder="شهادة إكسل المتقدم — 2021"></textarea>
+            <label for="f-courses" data-i18n="form.courses">دورات وشهادات (سطر لكل واحدة، اختياري)</label>
+            <textarea id="f-courses" data-bind="courses" rows="2" data-i18n-ph="form.courses.ph" placeholder="شهادة إكسل المتقدم — 2021"></textarea>
           </div>
         </fieldset>
 
         <fieldset>
-          <legend>شكل السيرة</legend>
-          <div class="styles-row" role="group" aria-label="اختيار شكل السيرة">
-            <button type="button" class="style-btn" data-action="style" data-style="classic" aria-pressed="true">كلاسيك</button>
-            <button type="button" class="style-btn" data-action="style" data-style="modern" aria-pressed="false">حديث</button>
-            <button type="button" class="style-btn" data-action="style" data-style="minimal" aria-pressed="false">بسيط</button>
+          <legend data-i18n="form.photo">الصورة الشخصية (اختياري)</legend>
+          <div class="photo-row">
+            <div class="photo-preview" id="photo-preview"><span data-i18n="photo.none">مفيش صورة</span></div>
+            <div class="photo-actions">
+              <input id="f-photo" type="file" accept="image/*" class="visually-hidden">
+              <label class="btn secondary small" for="f-photo" data-i18n="photo.choose">اختار صورة</label>
+              <button type="button" class="btn ghost small" data-action="photo-clear" data-i18n="photo.remove">امسح الصورة</button>
+              <label class="check"><input type="checkbox" id="f-photo-round" data-bind-check="photoRound" checked> <span data-i18n="photo.round">قص دائري</span></label>
+              <label class="check"><input type="checkbox" id="f-photo-show" data-bind-check="showPhoto" checked> <span data-i18n="photo.show">أظهر الصورة في السيرة</span></label>
+            </div>
           </div>
-          <div class="hint">تقدر تغيّر الشكل في أي وقت، والبيانات بتفضل زي ما هي.</div>
+          <div class="hint" data-i18n="photo.hint">الصورة بتفضل على جهازك ومش بتترفع لأي مكان، وبتظهر في السيرة المطبوعة.</div>
+          <div class="hint" data-i18n="photo.atsNote">الصورة والبيانات الشخصية مش بتظهر في قالب الدولي (ATS).</div>
         </fieldset>
 
         <fieldset>
-          <legend>مراجعة سريعة <span class="small" id="cv-score">0 من 7</span></legend>
+          <legend data-i18n="form.personal">بيانات شخصية (اختياري)</legend>
+          <div class="grid-2">
+            <div class="field">
+              <label for="f-dob" data-i18n="personal.dob">تاريخ الميلاد</label>
+              <input id="f-dob" type="text" data-bind="dob" data-i18n-ph="personal.dob.ph" placeholder="10 أغسطس 1999">
+            </div>
+            <div class="field">
+              <label for="f-nationality" data-i18n="personal.nationality">الجنسية</label>
+              <input id="f-nationality" type="text" data-bind="nationality" data-i18n-ph="personal.nationality.ph" placeholder="مصري">
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="field">
+              <label for="f-marital" data-i18n="personal.marital">الحالة الاجتماعية</label>
+              <select id="f-marital" data-bind="marital">
+                <option value="" data-i18n="marital.none">—</option>
+                <option value="single" data-i18n="marital.single">أعزب</option>
+                <option value="married" data-i18n="marital.married">متزوج</option>
+                <option value="divorced" data-i18n="marital.divorced">منفصل</option>
+                <option value="widowed" data-i18n="marital.widowed">أرمل</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-military" data-i18n="personal.military">الموقف من التجنيد</label>
+              <select id="f-military" data-bind="military">
+                <option value="" data-i18n="military.none">—</option>
+                <option value="done" data-i18n="military.done">أديت الخدمة</option>
+                <option value="exempt" data-i18n="military.exempt">معافى</option>
+                <option value="postponed" data-i18n="military.postponed">مؤجل</option>
+                <option value="na" data-i18n="military.na">لا ينطبق</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-address" data-i18n="personal.address">العنوان</label>
+            <input id="f-address" type="text" data-bind="address" data-i18n-ph="personal.address.ph" placeholder="المعادي، القاهرة">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend data-i18n="form.style">شكل السيرة</legend>
+          <div class="styles-row" role="group" aria-label="اختيار شكل السيرة" data-i18n-aria="form.style.group">
+            <button type="button" class="style-btn" data-action="style" data-style="pro" aria-pressed="true" data-i18n="style.pro">مصري</button>
+            <button type="button" class="style-btn" data-action="style" data-style="ats" aria-pressed="false" data-i18n="style.ats">دولي (ATS)</button>
+            <button type="button" class="style-btn" data-action="style" data-style="classic" aria-pressed="false" data-i18n="style.classic">كلاسيك</button>
+            <button type="button" class="style-btn" data-action="style" data-style="modern" aria-pressed="false" data-i18n="style.modern">حديث</button>
+            <button type="button" class="style-btn" data-action="style" data-style="minimal" aria-pressed="false" data-i18n="style.minimal">بسيط</button>
+          </div>
+          <div class="hint" data-i18n="style.hint">المصري بيحط الصورة والبيانات الشخصية اللي أصحاب العمل في مصر بيطلبوها. الدولي (ATS) عمود واحد ونص بس، من غير صورة ولا بيانات شخصية، وده الأنسب للتقديم برّه مصر ولأنظمة التوظيف الآلية.</div>
+          <div class="hint" data-i18n="style.hint.extra">تقدر تغيّر الشكل في أي وقت، والبيانات بتفضل زي ما هي.</div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span data-i18n="form.tips">مراجعة سريعة</span> <span class="small" id="cv-score">0 من 7</span></legend>
           <ul class="tips" id="cv-tips"></ul>
         </fieldset>
       </form>
@@ -137,20 +200,20 @@
       <!-- ================= المعاينة ================= -->
       <div class="preview-col">
         <div class="preview-bar no-print">
-          <button type="button" class="btn" data-action="print">⬇ نزّل السيرة PDF</button>
-          <button type="button" class="btn secondary small" data-action="demo">بيانات تجريبية</button>
-          <button type="button" class="btn ghost small" data-action="reset">امسح الكل</button>
+          <button type="button" class="btn" data-action="print" data-i18n="preview.download">⬇ نزّل السيرة PDF</button>
+          <button type="button" class="btn secondary small" data-action="demo" data-i18n="preview.demo">بيانات تجريبية</button>
+          <button type="button" class="btn ghost small" data-action="reset" data-i18n="preview.reset">امسح الكل</button>
           <span class="spacer"></span>
-          <span class="small">معاينة A4 · بتتحفظ أوتوماتيك</span>
+          <span class="small" data-i18n="preview.note">معاينة A4 · بتتحفظ أوتوماتيك</span>
         </div>
 
         <div class="cv-frame" id="cv-frame">
           <div class="cv-scaler" id="cv-scaler">
-            <div class="cv-page tpl-classic" id="cv-page"></div>
+            <div class="cv-page tpl-pro lang-ar" id="cv-page"></div>
           </div>
         </div>
 
-        <p class="preview-hint no-print">
+        <p class="preview-hint no-print" data-i18n-html="preview.hint">
           زر التنزيل بيفتح نافذة الطباعة: اختار <strong>«حفظ كـ PDF»</strong> أو <strong>«Save as PDF»</strong>، ومقاس الورق A4.
           لو لون السيرة مش ظاهر، فعّل خيار «رسومات الخلفية / Background graphics» في نافذة الطباعة.
         </p>
@@ -158,72 +221,75 @@
     </div>
 
     <div class="mobile-bar no-print">
-      <button type="button" class="btn" data-action="print">⬇ نزّل PDF</button>
-      <a class="btn secondary" href="#cv-frame">شوف المعاينة</a>
+      <button type="button" class="btn" data-action="print" data-i18n="mobile.download">⬇ نزّل PDF</button>
+      <a class="btn secondary" href="#cv-frame" data-i18n="mobile.preview">شوف المعاينة</a>
     </div>
 
     <section class="no-print" style="margin-top:34px">
-      <h2>إزاي الأداة بتشتغل</h2>
+      <h2 data-i18n="how.h2">إزاي الأداة بتشتغل</h2>
       <div class="cards">
         <div class="card">
-          <h3>1. اكتب بياناتك</h3>
-          <p>الاسم، الخبرة، التعليم، المهارات. كل حاجة بتتحفظ في متصفحك أوتوماتيك، فلو قفلت الصفحة ورجعت تكمل من نفس الجهاز.</p>
+          <h3 data-i18n="how.c1h">1. اكتب بياناتك</h3>
+          <p data-i18n="how.c1p">الاسم، الخبرة، التعليم، المهارات. كل حاجة بتتحفظ في متصفحك أوتوماتيك، فلو قفلت الصفحة ورجعت تكمل من نفس الجهاز.</p>
         </div>
         <div class="card">
-          <h3>2. شوف السيرة قدامك</h3>
-          <p>المعاينة بمقاس A4 بالظبط، وبتتحدث وأنت بتكتب. تقدر تبدّل بين تلات أشكال وتشوف الفرق فوراً.</p>
+          <h3 data-i18n="how.c2h">2. شوف السيرة قدامك</h3>
+          <p data-i18n="how.c2p">المعاينة بمقاس A4 بالظبط، وبتتحدث وأنت بتكتب. تقدر تبدّل بين أربع أشكال وتشوف الفرق فوراً.</p>
         </div>
         <div class="card">
-          <h3>3. اطبع PDF</h3>
-          <p>زر التنزيل بيفتح طباعة المتصفح، والمتصفح هو اللي بيرسم العربي، فالحروف بتطلع موصولة ومظبوطة مش مقطّعة.</p>
+          <h3 data-i18n="how.c3h">3. اطبع PDF</h3>
+          <p data-i18n="how.c3p">زر التنزيل بيفتح طباعة المتصفح، والمتصفح هو اللي بيرسم العربي، فالحروف بتطلع موصولة ومظبوطة مش مقطّعة.</p>
         </div>
       </div>
-      <p class="small" style="margin-top:12px">بياناتك مش بتترفع لأي سيرفر: كل الحساب بيحصل في متصفحك، وإحنا مش بنشوف حاجة.</p>
+      <p class="small" style="margin-top:12px" data-i18n="how.privacy">بياناتك مش بتترفع لأي سيرفر: كل الحساب بيحصل في متصفحك، وإحنا مش بنشوف حاجة.</p>
     </section>
 
     <section class="cta no-print">
       <div class="txt">
-        <h2>عايز سيرة مصممة بدل الجاهزة؟</h2>
-        <p>لو محتاج سيرة بتصميم مخصص وتنسيق لشركة معينة، أقدر أعملهالك بنفسي على فايفر.</p>
+        <h2 data-i18n="cta.h2">عايز سيرة مصممة بدل الجاهزة؟</h2>
+        <p data-i18n="cta.p">لو محتاج سيرة بتصميم مخصص وتنسيق لشركة معينة، أقدر أعملهالك بنفسي على فايفر.</p>
       </div>
-      <a class="btn" href="#" data-fiverr rel="noopener">شوف الخدمة على فايفر</a>
+      <a class="btn" href="#" data-fiverr rel="noopener" data-i18n="cta.btn">شوف الخدمة على فايفر</a>
     </section>
 
     <section class="no-print" id="articles" style="margin-top:34px">
-      <h2>مقالات تساعدك تكتب سيرة أحسن</h2>
+      <h2 data-i18n="articles.h2">مقالات تساعدك تكتب سيرة أحسن</h2>
+      <p class="small" data-i18n="articles.note">المقالات مكتوبة بالعربي.</p>
       <div class="cards">
         <div class="card">
-          <h3><a href="cv-without-experience.html">سيرة ذاتية بدون خبرة: إزاي تملأ صفحة كاملة</a></h3>
-          <p>مشروع التخرج، التدريبات، العمل التطوعي، والمهارات. أمثلة جاهزة تنقلها زي ما هي.</p>
-          <a class="more" href="cv-without-experience.html">اقرأ المقال</a>
+          <h3><a href="cv-without-experience.html" data-i18n="art1.h">سيرة ذاتية بدون خبرة: إزاي تملأ صفحة كاملة</a></h3>
+          <p data-i18n="art1.p">مشروع التخرج، التدريبات، العمل التطوعي، والمهارات. أمثلة جاهزة تنقلها زي ما هي.</p>
+          <a class="more" href="cv-without-experience.html" data-i18n="articles.read">اقرأ المقال</a>
         </div>
         <div class="card">
-          <h3><a href="cv-for-students.html">سيرة ذاتية لطالب جامعي: من أول سطر لآخر سطر</a></h3>
-          <p>ترتيب الأقسام، إيه اللي تحطه وإيه اللي تسيبه، وأمثلة لنبذة تناسب طالب في سنة تالتة.</p>
-          <a class="more" href="cv-for-students.html">اقرأ المقال</a>
+          <h3><a href="cv-for-students.html" data-i18n="art2.h">سيرة ذاتية لطالب جامعي: من أول سطر لآخر سطر</a></h3>
+          <p data-i18n="art2.p">ترتيب الأقسام، إيه اللي تحطه وإيه اللي تسيبه، وأمثلة لنبذة تناسب طالب في سنة تالتة.</p>
+          <a class="more" href="cv-for-students.html" data-i18n="articles.read">اقرأ المقال</a>
         </div>
         <div class="card">
-          <h3><a href="cv-mistakes.html">10 أخطاء في السيرة الذاتية بتضيع عليك الفرصة</a></h3>
-          <p>من «باحث عن عمل» في المسمى الوظيفي، لصورة مش محتاجة، لإيميل غريب. وإزاي تصلح كل واحد.</p>
-          <a class="more" href="cv-mistakes.html">اقرأ المقال</a>
+          <h3><a href="cv-mistakes.html" data-i18n="art3.h">10 أخطاء في السيرة الذاتية بتضيع عليك الفرصة</a></h3>
+          <p data-i18n="art3.p">من «باحث عن عمل» في المسمى الوظيفي، لصورة مش محتاجة، لإيميل غريب. وإزاي تصلح كل واحد.</p>
+          <a class="more" href="cv-mistakes.html" data-i18n="articles.read">اقرأ المقال</a>
         </div>
       </div>
     </section>
 
     <section class="no-print" id="faq" style="margin-top:34px">
-      <h2>أسئلة شائعة</h2>
-      <h3>هل الأداة مجانية فعلاً؟</h3>
-      <p>أيوه، ومفيش نسخة مدفوعة مخفية. بتكتب، بتنزّل، وخلاص. لو حبيت سيرة بتصميم مخصص، ده خدمة منفصلة على فايفر واختيارية بالكامل.</p>
-      <h3>هل بياناتي بتترفع على الموقع؟</h3>
-      <p>لأ. الأداة بتشتغل جوه متصفحك، والبيانات بتتحفظ في التخزين المحلي للمتصفح على جهازك بس. مفيش سيرفر بيستقبل بياناتك.</p>
-      <h3>ليه بستخدم طباعة المتصفح بدل زر تنزيل مباشر؟</h3>
-      <p>لأن العربي في مكتبات الـPDF الجاهزة بيتكسر: الحروف بتتفصل والاتجاه بيتقلب. طباعة المتصفح بتستخدم نفس المحرك اللي بيرسم الصفحة، فالنتيجة مظبوطة، وبتديك تحكم في المقاس والهوامش.</p>
-      <h3>السيرة بتطلع أكتر من صفحة، أعمل إيه؟</h3>
-      <p>قلّل النقط في كل خبرة لـ3 نقط، واشيل الخبرات الأقدم من 10 سنين لو مش ليها علاقة، وقلل المسافات من إعدادات الطباعة. سيرة لشخص خبرته أقل من 10 سنين الأحسن تبقى صفحة واحدة.</p>
-      <h3>هل السيرة بتشتغل مع أنظمة التوظيف (ATS)؟</h3>
-      <p>القوالب هنا نص حقيقي مش صورة، وترتيب الأقسام واضح، وده اللي بتقدر أنظمة التوظيف تقراه. بس تجنّب تحط بياناتك جوه جدول أو صورة، وخلي المسميات واضحة.</p>
-      <h3>أقدر أفتح السيرة وأعدّلها بعدين؟</h3>
-      <p>أيوه، على نفس الجهاز ونفس المتصفح: البيانات بتتحفظ لوحدها وبتظهر لما ترجع. لو مسحت بيانات المتصفح بتتمسح معاها، فنزّل الـPDF بعد ما تخلص.</p>
+      <h2 data-i18n="faq.h2">أسئلة شائعة</h2>
+      <h3 data-i18n="faq.q1">هل الأداة مجانية فعلاً؟</h3>
+      <p data-i18n="faq.a1">أيوه، ومفيش نسخة مدفوعة مخفية. بتكتب، بتنزّل، وخلاص. لو حبيت سيرة بتصميم مخصص، ده خدمة منفصلة على فايفر واختيارية بالكامل.</p>
+      <h3 data-i18n="faq.q2">هل بياناتي بتترفع على الموقع؟</h3>
+      <p data-i18n="faq.a2">لأ. الأداة بتشتغل جوه متصفحك، والبيانات بتتحفظ في التخزين المحلي للمتصفح على جهازك بس. مفيش سيرفر بيستقبل بياناتك.</p>
+      <h3 data-i18n="faq.q3">ليه بستخدم طباعة المتصفح بدل زر تنزيل مباشر؟</h3>
+      <p data-i18n="faq.a3">لأن العربي في مكتبات الـPDF الجاهزة بيتكسر: الحروف بتتفصل والاتجاه بيتقلب. طباعة المتصفح بتستخدم نفس المحرك اللي بيرسم الصفحة، فالنتيجة مظبوطة، وبتديك تحكم في المقاس والهوامش.</p>
+      <h3 data-i18n="faq.q4">السيرة بتطلع أكتر من صفحة، أعمل إيه؟</h3>
+      <p data-i18n="faq.a4">قلّل النقط في كل خبرة لـ3 نقط، واشيل الخبرات الأقدم من 10 سنين لو مش ليها علاقة، وقلل المسافات من إعدادات الطباعة. سيرة لشخص خبرته أقل من 10 سنين الأحسن تبقى صفحة واحدة.</p>
+      <h3 data-i18n="faq.q5">هل السيرة بتشتغل مع أنظمة التوظيف (ATS)؟</h3>
+      <p data-i18n="faq.a5">القوالب هنا نص حقيقي مش صورة، وترتيب الأقسام واضح، وده اللي بتقدر أنظمة التوظيف تقراه. بس تجنّب تحط بياناتك جوه جدول أو صورة، وخلي المسميات واضحة.</p>
+      <h3 data-i18n="faq.q6">أقدر أفتح السيرة وأعدّلها بعدين؟</h3>
+      <p data-i18n="faq.a6">أيوه، على نفس الجهاز ونفس المتصفح: البيانات بتتحفظ لوحدها وبتظهر لما ترجع. لو مسحت بيانات المتصفح بتتمسح معاها، فنزّل الـPDF بعد ما تخلص.</p>
+      <h3 data-i18n="faq.q7">السيرة تطلع عربي ولا إنجليزي؟</h3>
+      <p data-i18n="faq.a7">اللي تختاره من زرار اللغة فوق: عربي بترتيب من اليمين، أو إنجليزي بترتيب من الشمال. البيانات نفسها واحدة، بس العناوين والاتجاه بيتغيّروا.</p>
     </section>
 
   </div>
@@ -231,11 +297,11 @@
 
 <footer class="site-footer no-print">
   <div class="wrap cols">
-    <span>© <span data-year>2026</span> <span data-site-name>سيرتي</span> — أداة مجانية لعمل سيرة ذاتية بالعربي.</span>
-    <nav aria-label="روابط الفوتر">
-      <a href="index.html">الأداة</a>
-      <a href="templates.html">النماذج</a>
-      <a href="about.html">عن الموقع</a>
+    <span>© <span data-year>2026</span> <span data-site-name>Your CV</span> — <span data-i18n="footer.tagline">أداة مجانية لعمل سيرة ذاتية بالعربي والإنجليزي.</span></span>
+    <nav data-i18n-aria="nav.footer">
+      <a href="index.html" data-i18n="nav.tool">الأداة</a>
+      <a href="templates.html" data-i18n="nav.templates">النماذج</a>
+      <a href="about.html" data-i18n="nav.about">عن الموقع</a>
       <a href="privacy.html">سياسة الخصوصية</a>
     </nav>
   </div>
@@ -243,6 +309,7 @@
 
 <script src="assets/js/config.js"></script>
 <script src="assets/js/site.js"></script>
+<script src="assets/js/i18n.js"></script>
 <script src="assets/js/builder.js"></script>
 </body>
 </html>

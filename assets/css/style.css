@@ -425,3 +425,190 @@ input::placeholder, textarea::placeholder { color: #a4b0b9; }
   /* عشان العمود الجانبي يوصل لآخر الصفحة في الطباعة */
   .cv-page.tpl-modern { min-height: 296mm !important; }
 }
+
+/* ==========================================================================
+   إضافات: اللغة، الصورة، وقالبَي «احترافي» و«ATS»
+   ========================================================================== */
+
+/* ---------- زرار اللغة ---------- */
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid #ccd6dc;
+  border-radius: 9px;
+  overflow: hidden;
+  margin-inline-start: 10px;
+}
+.lang-btn {
+  background: #fff;
+  border: 0;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-2);
+  padding: 7px 12px;
+  cursor: pointer;
+  letter-spacing: .04em;
+}
+.lang-btn[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.lang-btn:hover { text-decoration: none; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0;
+}
+
+/* ---------- الصورة الشخصية في الفورم ---------- */
+.photo-row { display: flex; gap: 14px; align-items: flex-start; flex-wrap: wrap; }
+.photo-preview {
+  width: 84px; height: 84px;
+  border: 1px dashed #cfd8dd;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: #fbfcfc;
+  font-size: 11px; color: var(--ink-3); text-align: center;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+.photo-preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-preview img.square { border-radius: 0; }
+.photo-preview.has-photo { border-style: solid; border-color: #ccd6dc; }
+.photo-actions { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; flex: 1 1 160px; }
+.photo-actions .btn { min-height: 34px; }
+.photo-actions .check { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; color: var(--ink-2); cursor: pointer; }
+.photo-actions .check input { width: 17px; height: 17px; accent-color: var(--accent); }
+.photo-actions .btn:disabled { opacity: .45; cursor: default; }
+
+.styles-row .style-btn { flex: 1 1 18%; min-width: 92px; }
+
+/* ---------- الصورة جوه السيرة ---------- */
+.cv-photo {
+  width: 26mm; height: 26mm;
+  object-fit: cover; object-position: center;
+  border-radius: 50%;
+  display: block;
+  background: #fff;
+}
+.cv-photo.square { border-radius: 2mm; }
+.tpl-classic .head-photo { margin: 0 auto 4mm; }
+.tpl-minimal .head-photo { margin: 0 0 4mm; }
+.tpl-modern .aside-photo { margin-bottom: 4mm; width: 30mm; height: 30mm; }
+
+/* ---------- اتجاه السيرة حسب اللغة ---------- */
+.cv-page[dir="ltr"] { text-align: left; }
+
+/* ---------- قالب احترافي (زي تصميم السيرة الشخصية) ---------- */
+.tpl-pro { padding: 16mm 15mm; color: #0f172a; }
+.tpl-pro .pro-head { position: relative; margin: 0 0 7mm; }
+.tpl-pro .pro-head.has-photo { padding-inline-end: 34mm; min-height: 30mm; }
+.tpl-pro .pro-photo { position: absolute; inset-inline-end: 0; top: 0; }
+.tpl-pro .pro-photo .cv-photo { width: 28mm; height: 28mm; }
+.tpl-pro .cv-name { font-size: 22pt; font-weight: 700; letter-spacing: -.2px; margin: 0 0 2.4mm; line-height: 1.15; }
+.tpl-pro .pro-rule { height: 2px; background: #9fb3c8; margin: 0 0 3mm; }
+.tpl-pro .cv-role { font-size: 11pt; font-weight: 700; color: #1f2937; margin: 0 0 3mm; }
+.tpl-pro .pro-contact { font-size: 9.5pt; color: #374151; line-height: 1.65; }
+.tpl-pro .pro-contact .pro-line { margin: 0; }
+.tpl-pro .cv-section { margin: 0 0 5mm; }
+.tpl-pro .cv-section > h2 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: #0f172a;
+  border: 0;
+  border-bottom: 1px solid #d5dbe0;
+  padding: 0 0 1.4mm;
+  margin: 0 0 2.6mm;
+}
+.tpl-pro .cv-item h3 { font-size: 10.5pt; font-weight: 700; margin: 0; }
+.tpl-pro .cv-item .cv-meta { font-size: 9pt; color: #4b5563; margin: 0 0 1mm; }
+.tpl-pro .cv-item ul { margin: 1mm 0 0; padding-inline-start: 5mm; }
+.tpl-pro .cv-item li { margin: 0 0 .9mm; }
+.tpl-pro .cv-inline { font-size: 10pt; margin: 0; }
+.tpl-pro .cv-plain { margin: 0; padding-inline-start: 5mm; }
+.tpl-pro .cv-plain li { margin: 0 0 .9mm; }
+
+/* ---------- قالب ATS (آمن لأنظمة التوظيف) ---------- */
+.tpl-ats { padding: 18mm 16mm; color: #000; background: #fff; }
+.tpl-ats .cv-head { margin: 0 0 5mm; }
+.tpl-ats .cv-name { font-size: 17pt; font-weight: 700; margin: 0 0 1.5mm; letter-spacing: 0; line-height: 1.2; }
+.tpl-ats .cv-role { font-size: 11pt; font-weight: 400; color: #000; margin: 0 0 2.5mm; }
+.tpl-ats .cv-contact { display: block; font-size: 10pt; color: #000; margin: 0; }
+.tpl-ats .cv-contact span { display: block; margin: 0; }
+.tpl-ats .cv-contact .dot { display: none; }
+.tpl-ats .cv-section { margin: 0 0 4.5mm; }
+.tpl-ats .cv-section > h2 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: #000;
+  border: 0;
+  padding: 0;
+  margin: 0 0 2mm;
+}
+.tpl-ats .cv-item { margin: 0 0 3mm; }
+.tpl-ats .cv-item h3 { font-size: 10.5pt; font-weight: 700; }
+.tpl-ats .cv-item .cv-meta { font-size: 10pt; color: #000; }
+.tpl-ats .cv-item ul { margin: 1mm 0 0; padding-inline-start: 5mm; }
+.tpl-ats .cv-inline { font-size: 10.5pt; margin: 0; }
+
+/* الطباعة: الصورة والقوالب الجديدة */
+@media print {
+  .tpl-pro, .tpl-ats { padding: 15mm 14mm !important; }
+  .cv-photo { break-inside: avoid; }
+}
+
+/* ---------- البيانات الشخصية داخل السيرة ---------- */
+.cv-personal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2mm 4mm;
+  font-size: 9pt;
+  color: #475467;
+  margin: -2mm 0 4mm;
+}
+.cv-personal .dot { color: #c3ccd3; }
+.cv-personal strong { font-weight: 700; color: #101828; }
+.tpl-pro .cv-personal { margin: 0; }
+.tpl-pro .pro-contact .pro-line strong { font-weight: 700; color: #1f2937; }
+.tpl-ats .cv-personal { display: none; }
+
+/* ---------- ضبط المسافات عشان السيرة تطلع صفحة واحدة ---------- */
+.tpl-pro { padding: 14mm 13mm; }
+.tpl-pro .cv-section { margin: 0 0 4mm; }
+.tpl-pro .cv-section > h2 { margin: 0 0 2.2mm; padding-bottom: 1.2mm; }
+.tpl-pro .cv-item { margin: 0 0 2.6mm; }
+.tpl-pro .cv-section > ul,
+.tpl-pro .cv-section > .cv-plain { margin: 1mm 0 0; padding-inline-start: 5mm; }
+.tpl-pro .cv-head, .tpl-pro .pro-head { margin-bottom: 6mm; }
+
+.tpl-ats { padding: 16mm 15mm; }
+.tpl-ats .cv-section { margin: 0 0 4mm; }
+.tpl-ats .cv-item { margin: 0 0 2.6mm; }
+.tpl-ats .cv-section > ul { margin: 1mm 0 0; padding-inline-start: 5mm; }
+
+/* ---------- ضبط أدق: نسخة pro و ats في صفحة A4 واحدة ---------- */
+@media print {
+  .tpl-pro { padding: 12mm 13mm !important; }
+  .tpl-pro .pro-head { margin-bottom: 5mm !important; }
+  .tpl-pro .cv-section { margin: 0 0 3mm !important; }
+  .tpl-pro .cv-item { margin: 0 0 2.2mm !important; }
+  .tpl-pro .cv-section > h2 { margin: 0 0 1.8mm !important; padding-bottom: 1mm !important; }
+  .tpl-pro .cv-item li, .tpl-pro .cv-plain li { margin: 0 0 .6mm !important; }
+  .tpl-ats { padding: 14mm 15mm !important; }
+  .tpl-ats .cv-section { margin: 0 0 3.4mm !important; }
+  .tpl-ats .cv-item { margin: 0 0 2.4mm !important; }
+}
+
+@media print {
+  .tpl-pro { font-size: 10pt !important; line-height: 1.42 !important; }
+  .tpl-pro .cv-item li, .tpl-pro .cv-plain li { line-height: 1.4 !important; }
+  .tpl-pro .cv-name { font-size: 20pt !important; }
+  .tpl-pro .cv-role { font-size: 10.5pt !important; }
+  .tpl-pro .pro-contact { font-size: 9pt !important; line-height: 1.5 !important; }
+  .tpl-pro .cv-item h3 { font-size: 10pt !important; }
+  .tpl-pro .cv-section > h2 { font-size: 10pt !important; }
+}
