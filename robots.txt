@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# بعد ما تنشر الموقع، حط الدومين بدل السطر اللي تحت
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://arabic-cv-builder.github.io/sitemap.xml
